@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamil Bajor - Profesjonalne Ocieplenia Budynków</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; line-height: 1.6; color: #333; scroll-behavior: smooth; }
+        
+        :root {
+            --primary-color: #f39c12; 
+            --dark-color: #1a252f;
+            --light-bg: #f8f9fa;
+        }
+
+        /* Poprawiona Nawigacja */
+        nav {
+            background: #fff;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo { 
+            font-weight: 800; 
+            font-size: 1.4rem; 
+            color: #222; 
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+        .logo span { color: var(--primary-color); }
+        
+        .nav-contact { 
+            font-weight: 700; 
+            color: var(--primary-color); 
+            text-decoration: none; 
+            font-size: 1.1rem;
+            white-space: nowrap; /* To sprawia, że numer jest zawsze w jednej linii */
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Sekcja Hero */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(26, 37, 47, 0.85), rgba(26, 37, 47, 0.85)), 
+                        url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=2000') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding: 0 20px;
+            margin-top: 60px;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 20px; font-weight: 800; text-transform: uppercase; }
+        .hero p { font-size: 1.1rem; max-width: 600px; margin-bottom: 30px; opacity: 0.9; }
+        
+        .btn {
+            background: var(--primary-color);
+            color: #fff;
+            padding: 18px 45px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 700;
+            transition: 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .btn:hover { background: #e67e22; transform: translateY(-3px); box-shadow: 0 10px 20px rgba(243, 156, 18, 0.3); }
+
+        /* Usługi */
+        .services { padding: 80px 10%; background: #fff; }
+        .section-title { text-align: center; margin-bottom: 50px; }
+        .section-title h2 { font-size: 2.2rem; color: var(--dark-color); text-transform: uppercase; }
+        .section-title .divider { width: 50px; height: 4px; background: var(--primary-color); margin: 15px auto; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+        .card {
+            padding: 40px;
+            background: var(--light-bg);
+            border-radius: 8px;
+            transition: 0.4s;
+            border-left: 0px solid var(--primary-color);
+        }
+        .card:hover { transform: translateY(-5px); border-left: 10px solid var(--primary-color); background: #fff; box-shadow: 0 15px 40px rgba(0,0,0,0.05); }
+        .card h3 { margin-bottom: 15px; color: var(--dark-color); }
+
+        /* Kontakt */
+        .contact { padding: 100px 10%; background: var(--dark-color); color: #fff; text-align: center; }
+        .contact p { opacity: 0.7; text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem; }
+        .phone-box { font-size: clamp(1.8rem, 8vw, 3.5rem); font-weight: 800; color: var(--primary-color); margin: 20px 0; white-space: nowrap; }
+        .phone-box a { color: inherit; text-decoration: none; }
+
+        footer { padding: 30px; text-align: center; background: #111; color: #555; font-size: 0.8rem; border-top: 1px solid #222; }
+
+        /* Optymalizacja pod telefon */
+        @media (max-width: 600px) {
+            nav { padding: 15px 20px; flex-direction: column; gap: 10px; }
+            .hero h1 { font-size: 1.8rem; }
+            .services { padding: 60px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">BAJOR<span>OCIEPLENIA</span></div>
+        <a href="tel:+48519612342" class="nav-contact">📞 519 612 342</a>
+    </nav>
+
+    <section class="hero">
+        <h1>Solidne Ocieplenia</h1>
+        <p>Profesjonalne wykonawstwo i oszczędność energii dla Twojego domu. Sprawdź nasze realizacje.</p>
+        <a href="tel:+48519612342" class="btn">Zadzwoń po wycenę</a>
+    </section>
+
+    <section class="services">
+        <div class="section-title">
+            <h2>Dlaczego my?</h2>
+            <div class="divider"></div>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Precyzja</h3>
+                <p>Każdy detal elewacji wykonujemy z najwyższą starannością, dbając o estetykę i trwałość.</p>
+            </div>
+            <div class="card">
+                <h3>Oszczędność</h3>
+                <p>Prawidłowe ocieplenie to do 40% niższe rachunki za ogrzewanie w skali roku.</p>
+            </div>
+            <div class="card">
+                <h3>Terminy</h3>
+                <p>Szanujemy Twój czas. Prace realizujemy sprawnie i zgodnie z ustalonym harmonogramem.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <p>Masz pytania? Zadzwoń bezpośrednio</p>
+        <div class="phone-box">
+            <a href="tel:+48519612342">519 612 342</a>
+        </div>
+        <h3 style="font-weight: 400;">Kamil Bajor</h3>
+    </section>
+
+    <footer>
+        &copy; 2026 BAJOR OCIEPLENIA. Profesjonalne elewacje i docieplenia.
+    </footer>
+
+</body>
+</html>
